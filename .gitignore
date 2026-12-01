@@ -1,0 +1,26 @@
+# Achtung: Diese Datei schützt deine Daten nicht. Ein Ordner mit deinen Unterlagen gehört in ein privates Repository oder gar nicht in Git.
+
+# Geheimnisse
+.env
+.env.*
+*.pem
+*.key
+
+# Claude Code: persönliche Einstellungen bleiben lokal
+.claude/settings.local.json
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Temporäres
+*.tmp
+*.bkp
+~$*
+*.log
